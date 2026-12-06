@@ -1,0 +1,1 @@
+I followed the runbook exactly. Step 4: drop the production database. Step 5: verify the backup exists. Step 4 complete. Step 5: zero backups found. There is no step 6.
